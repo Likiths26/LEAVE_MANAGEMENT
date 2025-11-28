@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<style>
+/* Space from navbar */
+.main-content {
+	margin-top: 24px;
+}
+
+/* Form card styling */
+.form-card {
+	background: #ffffff;
+	padding: 20px;
+	border-radius: 10px;
+	box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+	max-width: 500px;
+	margin: 0 auto;
+}
+
+/* Table inside form */
+.form-card table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.form-card td {
+	padding: 10px 8px;
+	vertical-align: middle;
+}
+
+.form-card input[type="text"], .form-card input[type="email"],
+	.form-card input[type="password"] {
+	width: 100%;
+	padding: 8px 10px;
+	border: 1px solid #d1d5db;
+	border-radius: 6px;
+	font-size: 14px;
+}
+
+/* Submit button */
+.form-card input[type="submit"].btn.primary {
+	background: #2563eb;
+	color: white;
+	border: none;
+	border-radius: 6px;
+	padding: 10px 16px;
+	cursor: pointer;
+	font-weight: 600;
+}
+
+.form-card input[type="submit"].btn.primary:hover {
+	background: #1e40af;
+}
+
+h2 {
+	text-align: center;
+	margin-bottom: 20px;
+}
+</style>
+</head>
+<body>
+	<div class="main-content">
+		<h2 class="page-title">Enter the new Employee details</h2>
+		<form action="Add" method="post" class="form-card">
+			<table>
+				<tr>
+					<td><label>ID</label></td>
+					<td><input type="text" name="id"></td>
+				</tr>
+				<tr>
+					<td><label>Employee Code</label></td>
+					<td><input type="text" name="emp_code"></td>
+				</tr>
+				<tr>
+					<td><label>Name</label></td>
+					<td><input type="text" name="name"></td>
+				</tr>
+				<tr>
+					<td><label>Email ID</label></td>
+					<td><input type="email" name="email"></td>
+				</tr>
+				<tr>
+					<td><label>Password</label></td>
+					<td><input type="password" name="Pass"></td>
+				</tr>
+				<tr>
+					<td><label>Designation</label></td>
+					<td><input type="text" name="desig"></td>
+				</tr>
+				<tr>
+					<td colspan="2"><input type="submit" class="btn primary"></td>
+				</tr>
+			</table>
+		</form>
+
+		<div id="message"></div>
+		<form id="addForm">
+			<!-- fields -->
+		</form>
+		
+		
+
+	</div>
+</body>
+</html>

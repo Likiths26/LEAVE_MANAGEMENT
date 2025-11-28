@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="https://jakarta.ee/xml/ns/jakartaee"  id="WebApp_ID" version="6.0">
+  
+  <welcome-file-list>
+    <welcome-file>Loginifo.html</welcome-file>
+  </welcome-file-list>
+  
+  !... logininfo mapping....!
+  <servlet>
+		<servlet-name>Servlet1</servlet-name>
+		<servlet-class>com.leave.login.Loginfo</servlet-class>
+		 <load-on-startup>1</load-on-startup>
+	</servlet>
+	
+	<servlet-mapping>
+		<servlet-name>Servlet1</servlet-name>
+		<url-pattern>/Serv1</url-pattern>
+	</servlet-mapping>
+	
+	
+	!.. adding new emp...!
+	<servlet>
+    <servlet-name>addnewemp</servlet-name>
+    <servlet-class>com.leave.login.AddNewEMP</servlet-class>
+	<load-on-startup>2</load-on-startup>
+    
+  </servlet>
+  
+  <servlet-mapping>
+    <servlet-name>addnewemp</servlet-name>
+    <url-pattern>/Add</url-pattern>
+  </servlet-mapping>
+	
+	
+	!.. approvals mapping..!
+  <servlet>
+		<servlet-name>Approval</servlet-name>
+		<servlet-class>com.leave.admin.Approvals</servlet-class>
+		 <load-on-startup>3</load-on-startup>
+	</servlet>
+	
+	<servlet-mapping>
+		<servlet-name>Approval</servlet-name>
+		<url-pattern>/approval</url-pattern>
+	</servlet-mapping>
+	
+	
+	!... applyEmployee mapping ..!
+	<servlet>
+		<servlet-name>Employee</servlet-name>
+		<servlet-class>com.leave.employe.ApplyEmpLeave</servlet-class>
+		 <load-on-startup>4</load-on-startup>
+	</servlet>
+	
+	<servlet-mapping>
+		<servlet-name>Employee</servlet-name>
+		<url-pattern>/employee</url-pattern>
+	</servlet-mapping>
+	
+	
+	!... apprej.jsp mapping...!
+   <servlet>
+		<servlet-name>Apprej</servlet-name>
+		<servlet-class>src/main/webapp/views/apprej.jsp</servlet-class>
+		 
+	</servlet>
+	
+	<servlet-mapping>
+		<servlet-name>Apprej</servlet-name>
+		<url-pattern>/apprej</url-pattern>
+	</servlet-mapping> 
+	
+	!.... errorfile maping ..!
+   <servlet>
+		<servlet-name>ERROR</servlet-name>
+		<servlet-class>src/main/webapp/views/errorFile.html</servlet-class>
+		 
+	</servlet>
+	
+	<servlet-mapping>
+		<servlet-name>ERROR</servlet-name>
+		<url-pattern>/error</url-pattern>
+	</servlet-mapping>
+	
+	 
+  
+</web-app>
+

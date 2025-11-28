@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Navigation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px 0;
+        }
+
+        /* Same style as emp-nav */
+        .admin-nav {
+            background: #ffffff;
+            padding: 15px 30px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            display: flex;
+            gap: 40px;
+            align-items: center;
+            justify-content: center;
+            border-radius: 6px;
+            margin-bottom: 24px;
+        }
+
+        .admin-nav button {
+            padding: 10px 16px;
+            border: none;
+            border-radius: 6px;
+            font-weight: 600;
+            cursor: pointer;
+            color: white;
+            font-size: 14px;
+            transition: background 0.2s;
+        }
+
+        /* Approval */
+        .admin-nav button[value="Approval"] {
+            background: #2563eb;
+        }
+        .admin-nav button[value="Approval"]:hover {
+            background: #1e40af;
+        }
+
+        /* Employee Details */
+        .admin-nav button[value="emp_details"] {
+            background: #10b981;
+        }
+        .admin-nav button[value="emp_details"]:hover {
+            background: #047857;
+        }
+
+        /* Add New Employee */
+        .admin-nav button[value="new_emp"] {
+            background: #6366f1;
+        }
+        .admin-nav button[value="new_emp"]:hover {
+            background: #4f46e5;
+        }
+
+        /* Logout */
+        .admin-nav button.logout-btn {
+            background: #ef4444;
+        }
+        .admin-nav button.logout-btn:hover {
+            background: #b91c1c;
+        }
+    </style>
+</head>
+<body>
+
+<div class="admin-nav">
+    <form action="approval" method="post" style="display: flex; gap: 10px; margin:0;">
+        <button type="submit" name="action" value="Approval">Approval</button>
+        <button type="submit" name="action" value="emp_details">Employee Details</button>
+        <button type="submit" name="action" value="new_emp">Add New Employee</button>
+        <button type="submit" name="action" value="logout" class="logout-btn">Log Out</button>
+    </form>
+</div>
+
+</body>
+</html>
